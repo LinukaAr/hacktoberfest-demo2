@@ -1,0 +1,1 @@
+console.log("Welcome to Hacktoberfest 2025 Demo Website!");
